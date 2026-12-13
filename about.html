@@ -1,0 +1,474 @@
+
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <meta name="description" content="Conoce la formación académica, diplomados y certificaciones de Alexander Olmedo, Tecnólogo en Sistemas de Información y Desarrollador Web.">
+
+    <meta name="author" content="Alexander Olmedo">
+
+    <title>Quién Soy | Alexander Olmedo - Sistemas de Información</title>
+
+    <link rel="stylesheet" href="css/styles.css">
+</head>
+
+<body>
+
+    <!-- NAVEGACIÓN -->
+    <header>
+        <nav aria-label="Navegación principal">
+            <ul>
+                <li><a href="index.html">Inicio</a></li>
+                <li><a href="about.html" aria-current="page">Quién Soy</a></li>
+                <li><a href="projects.html">Proyectos</a></li>
+                <li><a href="contact.html">Contacto</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main>
+
+        <section id="quien-soy" class="about-section">
+
+            <h1>Quién soy</h1>
+
+            <div class="intro-bio">
+
+                <p>
+                    Soy <strong>Alexander Olmedo</strong>, Tecnólogo en
+                    Gestión de Sistemas de Información y Técnico Profesional
+                    en Programación Web y Multimedia.
+                </p>
+
+                <p>
+                    Cuento con más de 3 años de experiencia en soporte
+                    técnico, desarrollo de aplicaciones web y gestión
+                    de información en entornos organizacionales.
+                </p>
+
+                <p>
+                    Me especializo en el desarrollo de soluciones digitales
+                    utilizando tecnologías como JavaScript, React, PHP,
+                    MySQL, HTML y CSS. También cuento con conocimientos
+                    en análisis de datos, bases de datos y herramientas
+                    tecnológicas.
+                </p>
+
+                <p>
+                    Integro herramientas de inteligencia artificial como
+                    <strong>Cursor y Lovable</strong> para apoyar y
+                    optimizar los procesos de desarrollo, aplicando
+                    análisis, validación y comprensión técnica en cada
+                    solución.
+                </p>
+
+                <p>
+                    Me caracterizo por el aprendizaje continuo,
+                    la capacidad de adaptación y el interés por
+                    incorporar nuevas tecnologías a mis proyectos.
+                </p>
+
+            </div>
+
+            <!-- FORMACIÓN ACADÉMICA -->
+            <h2 class="section-heading">
+                🎓 Formación académica
+            </h2>
+
+            <div id="educacion-formal" class="edu-stack"></div>
+
+
+            <!-- DIPLOMADO -->
+            <h2 class="section-heading">
+                📚 Diplomados
+            </h2>
+
+            <div id="diplomados" class="edu-stack"></div>
+
+
+            <!-- CURSOS Y CERTIFICACIONES -->
+            <h2 class="section-heading">
+                🏅 Cursos y certificaciones profesionales
+            </h2>
+
+            <div id="otros-estudios" class="edu-stack"></div>
+
+
+            <!-- IDIOMAS -->
+            <h2 class="section-heading">
+                🌎 Formación en idiomas
+            </h2>
+
+            <div id="idiomas" class="edu-stack"></div>
+
+        </section>
+
+    </main>
+
+    <!-- FOOTER -->
+    <footer>
+        <p>&copy; 2026 Alexander Olmedo. Todos los derechos reservados.</p>
+    </footer>
+
+
+    <script>
+
+        // ==========================================
+        // 1. FORMACIÓN ACADÉMICA
+        // ==========================================
+
+        const formacionAcademica = [
+
+            {
+                institution: "Institución Tecnológica San José",
+                degree: "Tecnólogo en Gestión de Sistemas de la Información",
+                year: "2024",
+                certificate: "certificados/01-Estudios_profesionales/04-Acta y Diploma Tecnologo.pdf"
+            },
+
+            {
+                institution: "TEINCO – Corporación Tecnológica Industrial Colombiana",
+                degree: "Técnico Profesional en Programación Web y Multimedia",
+                year: "2022",
+                certificate: "certificados/01-Estudios_profesionales/02-Acta_Diploma_Teinco.pdf"
+            },
+
+            {
+                institution: "SENA – Servicio Nacional de Aprendizaje",
+                degree: "Técnico Profesional Integral en Asistencia en Organización de Archivos",
+                year: "2021",
+                certificate: "certificados/01-Estudios_profesionales/03-Acta_Diploma_SENA.pdf"
+            },
+
+            {
+                institution: "Instituto Tecnisistemas",
+                degree: "Técnico Laboral por Competencias en Manejo de Sistemas de la Información",
+                year: "2019",
+                certificate: "certificados/01-Estudios_profesionales/01-Acta_Diploma_Tecnisistemas.pdf"
+            }
+
+        ];
+
+
+        // ==========================================
+        // 2. DIPLOMADOS
+        // ==========================================
+
+        const diplomados = [
+
+            {
+                title: "Diplomado – Universidad de Caldas",
+                institution: "Universidad de Caldas",
+                year: "2022",
+                category: "Diplomado",
+                certificate: "certificados/02-Diplomado/01-Diplomado_Universidad_de_Caldas2022.pdf"
+            }
+
+        ];
+
+
+        // ==========================================
+        // 3. CURSOS Y CERTIFICACIONES
+        // ==========================================
+
+        const certificaciones = [
+
+            // DESARROLLO WEB Y PROGRAMACIÓN
+
+            {
+                title: "IBM Full-Stack JavaScript Developer",
+                institution: "IBM",
+                category: "Desarrollo Web",
+                certificate: "certificados/03-Cursos-sistemas/06-IBM_Full-Stack_JavaScript.pdf"
+            },
+
+            {
+                title: "Desarrollo Web",
+                institution: "Certificado de formación",
+                category: "Desarrollo Web",
+                certificate: "certificados/03-Cursos-sistemas/11-Desarrollo_web.pdf"
+            },
+
+            {
+                title: "WordPress",
+                institution: "Certificado de formación",
+                category: "Desarrollo Web",
+                certificate: "certificados/03-Cursos-sistemas/05-wp.pdf"
+            },
+
+            {
+                title: "Metodología de Programación",
+                institution: "Certificado de formación",
+                category: "Desarrollo Web",
+                certificate: "certificados/03-Cursos-sistemas/04-Metodologia_de_Programacion.pdf"
+            },
+
+
+            // CIBERSEGURIDAD Y SOPORTE TI
+
+            {
+                title: "Google Cybersecurity",
+                institution: "Google",
+                category: "Ciberseguridad y Soporte TI",
+                certificate: "certificados/03-Cursos-sistemas/07-CiberSeguridad_Google.pdf"
+            },
+
+            {
+                title: "Microsoft Support",
+                institution: "Microsoft",
+                category: "Ciberseguridad y Soporte TI",
+                certificate: "certificados/03-Cursos-sistemas/08-Microsoft_Support.pdf"
+            },
+
+            {
+                title: "IBM IT Scrum Master",
+                institution: "IBM",
+                category: "Ciberseguridad y Soporte TI",
+                certificate: "certificados/03-Cursos-sistemas/09-IBM_IT_Scrum_Master.pdf"
+            },
+
+
+            // BASES DE DATOS Y GESTIÓN
+
+            {
+                title: "Bases de Datos – Sistemas de Gestión",
+                institution: "Certificado de formación",
+                category: "Bases de Datos y Gestión",
+                certificate: "certificados/03-Cursos-sistemas/03-Bases_de_Datos_Sistemas_de_Gestion.pdf"
+            },
+
+            {
+                title: "Documentación del Sistema de Gestión de Calidad ISO 9001",
+                institution: "Certificado de formación",
+                category: "Bases de Datos y Gestión",
+                certificate: "certificados/03-Cursos-sistemas/02-Documentacion_Sistema_de_Gestion_Calidad_9001.pdf"
+            },
+
+            {
+                title: "Fundamentos de formación SENA",
+                institution: "SENA",
+                category: "Bases de Datos y Gestión",
+                certificate: "certificados/03-Cursos-sistemas/01-sena.pdf"
+            },
+
+
+            // OTROS CONOCIMIENTOS
+
+            {
+                title: "Formación From End",
+                institution: "Certificado de formación",
+                category: "Otros conocimientos",
+                certificate: "certificados/03-Cursos-sistemas/10-from-end.pdf"
+            }
+
+        ];
+
+
+        // ==========================================
+        // 4. IDIOMAS
+        // ==========================================
+
+        const idiomas = [
+
+            {
+                title: "Inglés – Nivel A1",
+                institution: "Certificado de formación",
+                category: "Idiomas",
+                certificate: "certificados/04-Ingles/01-Ingles_A1.pdf"
+            },
+
+            {
+                title: "Inglés – Nivel B1",
+                institution: "Certificado de formación",
+                category: "Idiomas",
+                certificate: "certificados/04-Ingles/02-Ingles_B1.pdf"
+            }
+
+        ];
+
+
+        // ==========================================
+        // FUNCIÓN GENERAL PARA CREAR TARJETAS
+        // ==========================================
+
+        function crearTarjeta(item, tipo = "curso") {
+
+            const iconos = {
+                academico: "🎓",
+                diplomado: "📚",
+                curso: "🏅",
+                idioma: "🌎"
+            };
+
+            const icono = iconos[tipo] || "🏅";
+
+            const anio = item.year
+                ? `<span class="year-badge">${item.year}</span>`
+                : "";
+
+            return `
+                <article class="edu-card">
+
+                    <div class="edu-card-left">
+
+                        <div class="edu-icon-box">
+                            ${icono}
+                        </div>
+
+                        <div>
+                            <h3 class="edu-title">
+                                ${item.degree || item.title}
+                            </h3>
+
+                            <p class="edu-subtitle">
+                                ${item.institution}
+                            </p>
+                        </div>
+
+                    </div>
+
+                    <div class="edu-card-right">
+
+                        ${anio}
+
+                        <a
+                            class="pdf-link-btn"
+                            href="${encodeURI(item.certificate)}"
+                            target="_blank"
+                            rel="noopener noreferrer"
+                            aria-label="Ver certificado PDF de ${item.degree || item.title}"
+                        >
+                            Ver certificado ↗
+                        </a>
+
+                    </div>
+
+                </article>
+            `;
+        }
+
+
+        // ==========================================
+        // 5. MOSTRAR FORMACIÓN ACADÉMICA
+        // ==========================================
+
+        function renderEducacionFormal() {
+
+            const container = document.getElementById("educacion-formal");
+
+            if (!container) return;
+
+            container.innerHTML = formacionAcademica
+                .map(item => crearTarjeta(item, "academico"))
+                .join("");
+
+        }
+
+
+        // ==========================================
+        // 6. MOSTRAR DIPLOMADOS
+        // ==========================================
+
+        function renderDiplomados() {
+
+            const container = document.getElementById("diplomados");
+
+            if (!container) return;
+
+            container.innerHTML = diplomados
+                .map(item => crearTarjeta(item, "diplomado"))
+                .join("");
+
+        }
+
+
+        // ==========================================
+        // 7. MOSTRAR CURSOS POR CATEGORÍA
+        // ==========================================
+
+        function renderCertificaciones() {
+
+            const container = document.getElementById("otros-estudios");
+
+            if (!container) return;
+
+            const categorias = [
+                ...new Set(certificaciones.map(item => item.category))
+            ];
+
+            const iconosCategoria = {
+                "Desarrollo Web": "💻",
+                "Ciberseguridad y Soporte TI": "🛡️",
+                "Bases de Datos y Gestión": "📊",
+                "Otros conocimientos": "📘"
+            };
+
+            container.innerHTML = categorias.map(categoria => {
+
+                const items = certificaciones.filter(
+                    item => item.category === categoria
+                );
+
+                return `
+
+                    <section class="cert-category">
+
+                        <h3 class="category-heading">
+                            ${iconosCategoria[categoria] || "🏅"}
+                            ${categoria}
+                        </h3>
+
+                        <div class="cert-grid">
+
+                            ${items.map(item =>
+                                crearTarjeta(item, "curso")
+                            ).join("")}
+
+                        </div>
+
+                    </section>
+
+                `;
+
+            }).join("");
+
+        }
+
+
+        // ==========================================
+        // 8. MOSTRAR IDIOMAS
+        // ==========================================
+
+        function renderIdiomas() {
+
+            const container = document.getElementById("idiomas");
+
+            if (!container) return;
+
+            container.innerHTML = idiomas
+                .map(item => crearTarjeta(item, "idioma"))
+                .join("");
+
+        }
+
+
+        // ==========================================
+        // INICIALIZACIÓN
+        // ==========================================
+
+        document.addEventListener("DOMContentLoaded", () => {
+
+            renderEducacionFormal();
+            renderDiplomados();
+            renderCertificaciones();
+            renderIdiomas();
+
+        });
+
+    </script>
+
+</body>
+</html>

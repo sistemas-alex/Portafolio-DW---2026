@@ -1,0 +1,471 @@
+
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <meta name="description" content="Contacta con Alexander Olmedo para proyectos de desarrollo web, aplicaciones, sistemas de información y soluciones digitales.">
+
+    <meta name="author" content="Alexander Olmedo">
+
+    <title>Contacto | Alexander Olmedo - Desarrollador Web</title>
+
+    <link rel="stylesheet" href="css/styles.css">
+</head>
+
+<body>
+
+    <!-- NAVEGACIÓN -->
+
+    <header>
+        <nav aria-label="Navegación principal">
+            <ul>
+                <li><a href="index.html">Inicio</a></li>
+                <li><a href="about.html">Quién Soy</a></li>
+                <li><a href="projects.html">Proyectos</a></li>
+                <li><a href="contact.html" aria-current="page">Contacto</a></li>
+            </ul>
+        </nav>
+    </header>
+
+
+    <main>
+
+        <section id="contacto" class="contact-page">
+
+            <!-- PRESENTACIÓN -->
+
+            <h1>Contacto</h1>
+
+            <p class="projects-intro">
+                ¿Necesitas desarrollar una página web, una aplicación
+                personalizada o un sistema de información para tu
+                negocio? Puedo ayudarte a construir soluciones
+                digitales, integrar bases de datos y automatizar
+                procesos. Escríbeme y conversemos sobre tu proyecto.
+            </p>
+
+
+            <!-- CERTIFICACIÓN -->
+
+            <div class="badge-showcase">
+
+                <img
+                    src="img/ibm.png"
+                    alt="Identidad de IBM"
+                    loading="lazy"
+                >
+
+                <p class="badge-caption">
+                    Formación en desarrollo Full-Stack JavaScript – IBM
+                </p>
+
+            </div>
+
+
+            <div class="contact-grid">
+
+
+                <!-- INFORMACIÓN DE CONTACTO -->
+
+                <section class="contact-card">
+
+                    <h2>Información de contacto</h2>
+
+
+                    <!-- NOMBRE -->
+
+                    <div class="contact-item">
+
+                        <div>
+                            <span class="contact-label">Nombre</span>
+
+                            <span class="contact-value">
+                                Alexander Olmedo
+                            </span>
+                        </div>
+
+                    </div>
+
+
+                    <!-- TELÉFONO -->
+
+                    <div class="contact-item">
+
+                        <div>
+
+                            <span class="contact-label">
+                                Teléfono / WhatsApp
+                            </span>
+
+                            <span class="contact-value">
+
+                                <a
+                                    href="https://wa.me/573105247136"
+                                    target="_blank"
+                                    rel="noopener noreferrer"
+                                >
+                                    +57 310 524 7136
+                                </a>
+
+                            </span>
+
+                        </div>
+
+                        <button
+                            type="button"
+                            class="btn-copy"
+                            onclick="copiarTexto('3105247136', this)"
+                        >
+                            Copiar número
+                        </button>
+
+                    </div>
+
+
+                    <!-- CORREO -->
+
+                    <div class="contact-item">
+
+                        <div>
+
+                            <span class="contact-label">
+                                Correo electrónico
+                            </span>
+
+                            <span class="contact-value">
+
+                                <a href="mailto:alexanderolmedo100@gmail.com">
+                                    alexanderolmedo100@gmail.com
+                                </a>
+
+                            </span>
+
+                        </div>
+
+                        <button
+                            type="button"
+                            class="btn-copy"
+                            onclick="copiarTexto('alexanderolmedo100@gmail.com', this)"
+                        >
+                            Copiar correo
+                        </button>
+
+                    </div>
+
+
+                    <!-- SITIO WEB -->
+
+                    <div class="contact-item">
+
+                        <div>
+
+                            <span class="contact-label">
+                                Sitio web
+                            </span>
+
+                            <span class="contact-value">
+
+                                <a
+                                    href="https://sistemas-majovit.vercel.app/"
+                                    target="_blank"
+                                    rel="noopener noreferrer"
+                                >
+                                    Sistemas-Majovit
+                                </a>
+
+                            </span>
+
+                        </div>
+
+                    </div>
+
+
+                    <!-- PERFILES -->
+
+                    <div class="contact-item">
+
+                        <div>
+
+                            <span class="contact-label">
+                                Perfiles profesionales
+                            </span>
+
+                            <span class="contact-value">
+
+                                <a
+                                    href="https://github.com/sistemas-alex"
+                                    target="_blank"
+                                    rel="noopener noreferrer"
+                                >
+                                    GitHub
+                                </a>
+
+                                ·
+
+                                <a
+                                    href="https://www.linkedin.com/in/alexanderolmedo/"
+                                    target="_blank"
+                                    rel="noopener noreferrer"
+                                >
+                                    LinkedIn
+                                </a>
+
+                            </span>
+
+                        </div>
+
+                    </div>
+
+                </section>
+
+
+                <!-- FORMULARIO DE CONTACTO -->
+
+                <section class="contact-form-card">
+
+                    <h2>Envíame un mensaje</h2>
+
+                    <p>
+                        Cuéntame qué necesitas y me pondré en contacto
+                        contigo.
+                    </p>
+
+
+                    <form id="contactForm">
+
+                        <div class="form-group">
+
+                            <label for="nombre">
+                                Tu nombre
+                            </label>
+
+                            <input
+                                type="text"
+                                id="nombre"
+                                name="nombre"
+                                placeholder="Ej. Fulanito Detal"
+                                autocomplete="name"
+                                maxlength="100"
+                                required
+                            >
+
+                        </div>
+
+
+                        <div class="form-group">
+
+                            <label for="correo">
+                                Correo electrónico
+                            </label>
+
+                            <input
+                                type="email"
+                                id="correo"
+                                name="correo"
+                                placeholder="correo@ejemplo.com"
+                                autocomplete="email"
+                                maxlength="150"
+                                required
+                            >
+
+                        </div>
+
+
+                        <div class="form-group">
+
+                            <label for="mensaje">
+                                ¿En qué te puedo ayudar?
+                            </label>
+
+                            <textarea
+                                id="mensaje"
+                                name="mensaje"
+                                placeholder="Cuéntame sobre tu proyecto, aplicación web, sistema de información o necesidad tecnológica..."
+                                rows="5"
+                                maxlength="2000"
+                                required
+                            ></textarea>
+
+                        </div>
+
+
+                        <div class="form-actions">
+
+                            <button
+                                type="submit"
+                                class="btn-primary-link"
+                            >
+                                Enviar por WhatsApp
+                            </button>
+
+                            <button
+                                type="button"
+                                id="btnCorreo"
+                                class="btn-secondary-link"
+                            >
+                                Enviar por correo
+                            </button>
+
+                        </div>
+
+                        <p
+                            id="contactStatus"
+                            role="status"
+                            aria-live="polite"
+                        ></p>
+
+                    </form>
+
+                </section>
+
+            </div>
+
+        </section>
+
+    </main>
+
+
+    <!-- FOOTER -->
+
+    <footer>
+        <p>
+            &copy; 2026 Alexander Olmedo.
+            Todos los derechos reservados.
+        </p>
+    </footer>
+
+
+    <!-- FUNCIONALIDADES JAVASCRIPT -->
+
+    <script>
+
+        // ==========================================
+        // 1. COPIAR INFORMACIÓN
+        // ==========================================
+
+        async function copiarTexto(texto, boton) {
+
+            const textoOriginal = boton.textContent;
+
+            try {
+
+                await navigator.clipboard.writeText(texto);
+
+                boton.textContent = "¡Copiado!";
+
+                setTimeout(() => {
+                    boton.textContent = textoOriginal;
+                }, 1800);
+
+            } catch (error) {
+
+                boton.textContent = "No disponible";
+
+                setTimeout(() => {
+                    boton.textContent = textoOriginal;
+                }, 1800);
+
+            }
+
+        }
+
+
+        // ==========================================
+        // 2. CONSTRUIR MENSAJE
+        // ==========================================
+
+        function construirMensaje() {
+
+            const nombre = document
+                .getElementById("nombre")
+                .value.trim();
+
+            const correo = document
+                .getElementById("correo")
+                .value.trim();
+
+            const mensaje = document
+                .getElementById("mensaje")
+                .value.trim();
+
+            return `
+Hola Alexander.
+
+Mi nombre es: ${nombre}
+
+Mi correo electrónico es: ${correo}
+
+Quisiera contactarte para conversar sobre lo siguiente:
+
+${mensaje}
+
+Enviado desde tu portafolio web.
+            `.trim();
+
+        }
+
+
+        // ==========================================
+        // 3. ENVIAR MENSAJE POR WHATSAPP
+        // ==========================================
+
+        document
+            .getElementById("contactForm")
+            .addEventListener("submit", function (event) {
+
+                event.preventDefault();
+
+                if (!this.reportValidity()) return;
+
+                const mensaje = encodeURIComponent(
+                    construirMensaje()
+                );
+
+                const url =
+                    `https://wa.me/573105247136?text=${mensaje}`;
+
+                window.open(
+                    url,
+                    "_blank",
+                    "noopener,noreferrer"
+                );
+
+            });
+
+
+        // ==========================================
+        // 4. ENVIAR MENSAJE POR CORREO
+        // ==========================================
+
+        document
+            .getElementById("btnCorreo")
+            .addEventListener("click", function () {
+
+                const form = document.getElementById("contactForm");
+
+                if (!form.reportValidity()) return;
+
+                const asunto = encodeURIComponent(
+                    "Contacto desde mi portafolio web"
+                );
+
+                const cuerpo = encodeURIComponent(
+                    construirMensaje()
+                );
+
+                const correo =
+                    "alexanderolmedo100@gmail.com";
+
+                window.location.href =
+                    `mailto:${correo}?subject=${asunto}&body=${cuerpo}`;
+
+            });
+
+    </script>
+
+</body>
+
+</html>

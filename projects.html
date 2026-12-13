@@ -1,0 +1,660 @@
+
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <meta name="description" content="Portafolio profesional de Alexander Olmedo. Desarrollo de aplicaciones web, sistemas de información y soluciones digitales.">
+
+    <meta name="author" content="Alexander Olmedo">
+
+    <title>Proyectos | Alexander Olmedo - Desarrollador Web</title>
+
+    <link rel="stylesheet" href="css/styles.css">
+
+    <style>
+
+        /* CONTENEDOR GENERAL */
+
+        .projects-page {
+            max-width: 1100px;
+            margin: 40px auto;
+            padding: 0 20px;
+        }
+
+        .projects-page h1 {
+            text-align: center;
+            margin-bottom: 15px;
+        }
+
+        .projects-intro {
+            max-width: 850px;
+            margin: 0 auto 40px;
+            text-align: center;
+            line-height: 1.8;
+            color: #666;
+        }
+
+        /* CUADRÍCULA */
+
+        .portfolio-grid {
+            display: grid;
+            grid-template-columns: repeat(2, minmax(0, 1fr));
+            gap: 30px;
+            margin-top: 30px;
+        }
+
+        /* TARJETAS */
+
+        .portfolio-card {
+            background: #fff;
+            border: 1px solid #e1e5e8;
+            border-radius: 20px;
+            padding: 20px;
+            display: flex;
+            flex-direction: column;
+            gap: 16px;
+            min-width: 0;
+            box-shadow: 0 2px 5px rgba(0,0,0,.03);
+            transition: transform .25s ease, box-shadow .25s ease;
+        }
+
+        .portfolio-card:hover {
+            transform: translateY(-5px);
+            box-shadow: 0 10px 25px rgba(0,0,0,.08);
+        }
+
+        .portfolio-card h2 {
+            font-size: 19px;
+            line-height: 1.4;
+            margin: 0;
+            color: #202b3a;
+        }
+
+        /* VISTA PREVIA */
+
+        .preview-window {
+            width: 100%;
+            height: 320px;
+            overflow: hidden;
+            border: 1px solid #e0e5e9;
+            border-radius: 13px;
+            background: #f1f4f8;
+        }
+
+        .preview-window iframe {
+            width: 100%;
+            height: 100%;
+            border: 0;
+            display: block;
+            background: white;
+        }
+
+        /* PREVISUALIZACIÓN SIN DEMO */
+
+        .preview-placeholder {
+            height: 100%;
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+            align-items: center;
+            text-align: center;
+            padding: 25px;
+            background: linear-gradient(145deg, #101b30, #203d60);
+            color: white;
+        }
+
+        .preview-placeholder .preview-icon {
+            font-size: 65px;
+            margin-bottom: 15px;
+        }
+
+        .preview-placeholder h3 {
+            font-size: 22px;
+            margin: 5px 0;
+        }
+
+        .preview-placeholder p {
+            color: #d2dce9;
+            line-height: 1.6;
+            font-size: 14px;
+        }
+
+        .preview-label {
+            display: inline-block;
+            background: #eaf5ff;
+            color: #2563a6;
+            padding: 6px 11px;
+            border-radius: 20px;
+            font-size: 11px;
+            font-weight: 600;
+            width: fit-content;
+        }
+
+        /* DESCRIPCIÓN */
+
+        .portfolio-description {
+            color: #606a75;
+            font-size: 14px;
+            line-height: 1.7;
+            margin: 0;
+            flex-grow: 1;
+        }
+
+        /* BOTONES */
+
+        .portfolio-actions {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 10px;
+            margin-top: auto;
+        }
+
+        .portfolio-btn {
+            display: inline-flex;
+            align-items: center;
+            justify-content: center;
+            padding: 9px 15px;
+            border-radius: 10px;
+            text-decoration: none;
+            font-size: 13px;
+            font-weight: 600;
+            transition: .2s ease;
+        }
+
+        .portfolio-btn.primary {
+            background: #20b5c9;
+            color: white;
+        }
+
+        .portfolio-btn.primary:hover {
+            background: #1593a5;
+        }
+
+        .portfolio-btn.secondary {
+            background: white;
+            color: #273444;
+            border: 1px solid #dce1e6;
+        }
+
+        .portfolio-btn.secondary:hover {
+            background: #f1f5f9;
+        }
+
+        /* PIE DE SECCIÓN */
+
+        .portfolio-footer {
+            text-align: center;
+            margin: 55px 0 35px;
+            padding: 30px 20px;
+            border-radius: 15px;
+            background: #f5f8fb;
+        }
+
+        .portfolio-footer p {
+            line-height: 1.7;
+            color: #657080;
+        }
+
+        /* RESPONSIVE */
+
+        @media (max-width: 750px) {
+
+            .portfolio-grid {
+                grid-template-columns: 1fr;
+                gap: 22px;
+            }
+
+            .preview-window {
+                height: 300px;
+            }
+
+        }
+
+        @media (max-width: 450px) {
+
+            .projects-page {
+                padding: 0 12px;
+            }
+
+            .portfolio-card {
+                padding: 14px;
+            }
+
+            .preview-window {
+                height: 260px;
+            }
+
+            .portfolio-actions {
+                flex-direction: column;
+            }
+
+            .portfolio-btn {
+                width: 100%;
+                box-sizing: border-box;
+            }
+
+        }
+
+    </style>
+
+</head>
+
+<body>
+
+    <!-- NAVEGACIÓN -->
+
+    <header>
+        <nav aria-label="Navegación principal">
+            <ul>
+                <li><a href="index.html">Inicio</a></li>
+                <li><a href="about.html">Quién Soy</a></li>
+                <li><a href="projects.html" aria-current="page">Proyectos</a></li>
+                <li><a href="contact.html">Contacto</a></li>
+            </ul>
+        </nav>
+    </header>
+
+
+    <main>
+
+        <section class="projects-page">
+
+            <h1>Mis proyectos</h1>
+
+            <p class="projects-intro">
+                Desarrollo aplicaciones web y soluciones digitales
+                orientadas a la gestión de información, automatización
+                de procesos y optimización de tareas organizacionales.
+                Explora mis proyectos y conoce algunas de las
+                soluciones tecnológicas que he construido.
+            </p>
+
+
+            <h2 class="section-heading">
+                💻 Desarrollo Web y Sistemas de Información
+            </h2>
+
+
+            <div class="portfolio-grid">
+
+
+                <!-- 1. CONCILIACIÓN BANCARIA -->
+
+                <article class="portfolio-card">
+
+                    <h2>Sistema de Conciliación Bancaria Automática</h2>
+
+                    <span class="preview-label">
+                        Aplicación Web · Contabilidad
+                    </span>
+
+                    <div class="preview-window">
+
+                        <iframe
+                            src="https://sistemas-alex.github.io/Sistema-de-Conciliaci-n-Bancaria-Automatica/"
+                            title="Vista previa de Conciliación Bancaria"
+                            loading="lazy">
+                        </iframe>
+
+                    </div>
+
+                    <p class="portfolio-description">
+                        Aplicación web para cruzar extractos bancarios
+                        y libros auxiliares en Excel y CSV. Incluye
+                        reglas de conciliación, validación de
+                        movimientos, indicadores gráficos y exportación
+                        de resultados a Excel y PDF.
+                    </p>
+
+                    <div class="portfolio-actions">
+
+                        <a
+                            class="portfolio-btn primary"
+                            href="https://sistemas-alex.github.io/Sistema-de-Conciliaci-n-Bancaria-Automatica/"
+                            target="_blank"
+                            rel="noopener noreferrer">
+                            Abrir aplicación ↗
+                        </a>
+
+                    </div>
+
+                </article>
+
+
+                <!-- 2. INVENTARIO -->
+
+                <article class="portfolio-card">
+
+                    <h2>InventarioPro — Sistema CRUD de Stock</h2>
+
+                    <span class="preview-label">
+                        JavaScript · Gestión de Inventarios
+                    </span>
+
+                    <div class="preview-window">
+
+                        <iframe
+                            src="https://sistemas-alex.github.io/gestion-inventario/"
+                            title="Vista previa de InventarioPro"
+                            loading="lazy">
+                        </iframe>
+
+                    </div>
+
+                    <p class="portfolio-description">
+                        Aplicación desarrollada con JavaScript ES6+,
+                        HTML5 y CSS3 para administrar productos,
+                        controlar existencias, calcular la valorización
+                        del inventario, generar alertas de stock y
+                        exportar información.
+                    </p>
+
+                    <div class="portfolio-actions">
+
+                        <a
+                            class="portfolio-btn primary"
+                            href="https://sistemas-alex.github.io/gestion-inventario/"
+                            target="_blank"
+                            rel="noopener noreferrer">
+                            Abrir aplicación ↗
+                        </a>
+
+                        <a
+                            class="portfolio-btn secondary"
+                            href="https://github.com/sistemas-alex/gestion-inventario"
+                            target="_blank"
+                            rel="noopener noreferrer">
+                            Ver código GitHub
+                        </a>
+
+                    </div>
+
+                </article>
+
+
+                <!-- 3. GESTIÓN DOCUMENTAL -->
+
+                <article class="portfolio-card">
+
+                    <h2>GestiónDoc — Tablero Kanban de Trámites</h2>
+
+                    <span class="preview-label">
+                        Aplicación Web · Gestión Documental
+                    </span>
+
+                    <div class="preview-window">
+
+                        <iframe
+                            src="https://sistemas-alex.github.io/control-tramites/"
+                            title="Vista previa de GestiónDoc"
+                            loading="lazy">
+                        </iframe>
+
+                    </div>
+
+                    <p class="portfolio-description">
+                        Sistema web para registrar, organizar y
+                        realizar seguimiento a trámites y radicados.
+                        Incorpora tablero Kanban, estados de gestión,
+                        filtros de búsqueda y seguimiento de
+                        actividades.
+                    </p>
+
+                    <div class="portfolio-actions">
+
+                        <a
+                            class="portfolio-btn primary"
+                            href="https://sistemas-alex.github.io/control-tramites/"
+                            target="_blank"
+                            rel="noopener noreferrer">
+                            Abrir aplicación ↗
+                        </a>
+
+                        <a
+                            class="portfolio-btn secondary"
+                            href="https://github.com/sistemas-alex/control-tramites"
+                            target="_blank"
+                            rel="noopener noreferrer">
+                            Ver código GitHub
+                        </a>
+
+                    </div>
+
+                </article>
+
+
+                <!-- 4. SIMULADOR FINANCIERO -->
+
+                <article class="portfolio-card">
+
+                    <h2>FinanCalc Pro — Simulador Financiero</h2>
+
+                    <span class="preview-label">
+                        Aplicación Web · Cálculos Financieros
+                    </span>
+
+                    <div class="preview-window">
+
+                        <iframe
+                            src="https://sistemas-alex.github.io/simulador-financiero/"
+                            title="Vista previa de FinanCalc Pro"
+                            loading="lazy">
+                        </iframe>
+
+                    </div>
+
+                    <p class="portfolio-description">
+                        Herramienta web para simular créditos,
+                        calcular cuotas, convertir tasas de interés
+                        y generar tablas de amortización mediante
+                        el sistema francés. Permite exportar los
+                        resultados en formato CSV.
+                    </p>
+
+                    <div class="portfolio-actions">
+
+                        <a
+                            class="portfolio-btn primary"
+                            href="https://sistemas-alex.github.io/simulador-financiero/"
+                            target="_blank"
+                            rel="noopener noreferrer">
+                            Abrir aplicación ↗
+                        </a>
+
+                        <a
+                            class="portfolio-btn secondary"
+                            href="https://github.com/sistemas-alex/simulador-financiero"
+                            target="_blank"
+                            rel="noopener noreferrer">
+                            Ver código GitHub
+                        </a>
+
+                    </div>
+
+                </article>
+
+
+                <!-- 5. SISTEMA DE ACTIVOS -->
+
+                <article class="portfolio-card">
+
+                    <h2>Sistema de Gestión de Activos Fijos</h2>
+
+                    <span class="preview-label">
+                        PHP · MySQL · Sistemas de Información
+                    </span>
+
+                    <div class="preview-window">
+
+                        <div class="preview-placeholder">
+
+                            <div class="preview-icon">🏢</div>
+
+                            <h3>Gestión de Activos</h3>
+
+                            <p>
+                                Sistema de información para la
+                                administración y control de
+                                activos fijos.
+                            </p>
+
+                            <span class="preview-label">
+                                Repositorio GitHub
+                            </span>
+
+                        </div>
+
+                    </div>
+
+                    <p class="portfolio-description">
+                        Sistema orientado a la gestión de activos
+                        fijos, con módulos de registro, administración,
+                        clasificación, consulta y control de
+                        información. Desarrollado con tecnologías
+                        PHP y MySQL.
+                    </p>
+
+                    <div class="portfolio-actions">
+
+                        <a
+                            class="portfolio-btn secondary"
+                            href="https://github.com/sistemas-alex/activos"
+                            target="_blank"
+                            rel="noopener noreferrer">
+                            Ver proyecto GitHub ↗
+                        </a>
+
+                    </div>
+
+                </article>
+
+
+                <!-- 6. SISTEMAS MAJOVIT -->
+
+                <article class="portfolio-card">
+
+                    <h2>Sistemas-Majovit — Soluciones Digitales</h2>
+
+                    <span class="preview-label">
+                        Desarrollo Web · Servicios Tecnológicos
+                    </span>
+
+                    <div class="preview-window">
+
+                        <iframe
+                            src="https://sistemas-majovit.vercel.app/"
+                            title="Vista previa de Sistemas-Majovit"
+                            loading="lazy">
+                        </iframe>
+
+                    </div>
+
+                    <p class="portfolio-description">
+                        Plataforma de servicios digitales enfocada
+                        en ofrecer soluciones tecnológicas,
+                        desarrollo de páginas web y herramientas
+                        digitales para responder a las necesidades
+                        de personas y organizaciones.
+                    </p>
+
+                    <div class="portfolio-actions">
+
+                        <a
+                            class="portfolio-btn primary"
+                            href="https://sistemas-majovit.vercel.app/"
+                            target="_blank"
+                            rel="noopener noreferrer">
+                            Visitar sitio web ↗
+                        </a>
+
+                    </div>
+
+                </article>
+
+
+            </div>
+
+
+            <!-- TECNOLOGÍAS -->
+
+            <section class="technologies-section">
+
+                <h2 class="section-heading">
+                    🛠️ Tecnologías y herramientas
+                </h2>
+
+                <div class="tech-list">
+
+                    <span class="year-badge">HTML5</span>
+                    <span class="year-badge">CSS3</span>
+                    <span class="year-badge">JavaScript</span>
+                    <span class="year-badge">React</span>
+                    <span class="year-badge">PHP</span>
+                    <span class="year-badge">MySQL</span>
+                    <span class="year-badge">Node.js</span>
+                    <span class="year-badge">Python</span>
+                    <span class="year-badge">Git</span>
+                    <span class="year-badge">GitHub</span>
+                    <span class="year-badge">Cursor</span>
+                    <span class="year-badge">Lovable</span>
+
+                </div>
+
+            </section>
+
+
+            <!-- Analisis de Datos -->
+
+
+            <div class="badge-showcase">
+
+                <article class="featured-project">
+                <div class="featured-header">
+                    <h3>📊 Tablero Interactivo: Informe Financiero en Power BI</h3>
+                    <div class="proj-actions">
+                        <span class="year-badge">Power BI</span>
+                        <a class="btn-secondary-link" href="https://github.com/sistemas-alex/Portafolio_PowerBI/tree/main/Informe%20Financiero" target="_blank" rel="noopener noreferrer">
+                            Ver en GitHub
+                        </a>
+                    </div>
+                </div>
+
+                <div class="iframe-wrapper">
+                    <iframe
+                        title="Proyecto Informe Financiero - Alexander Olmedo"
+                        src="https://app.powerbi.com/view?r=eyJrIjoiZDdmZjNlYmUtODQyZC00M2NiLTgyYjgtNTBjOTc5YWU2YTM5IiwidCI6ImYwNWNiMDJkLTM0OTctNGY2Mi1hNmJjLTI4M2EwMmQyZjZjZCIsImMiOjR9"
+                        allowfullscreen="true">
+                    </iframe>
+                </div>
+
+                <p class="featured-desc">
+                    Reporte financiero dinámico en Power BI enfocado en el análisis de ventas e indicadores clave: ingresos totales, evolución por producto, márgenes de rentabilidad y desempeño comercial, diseñado para facilitar el seguimiento ejecutivo y la toma de decisiones estratégicas.
+                </p>
+            </article>
+
+           
+
+            </div>
+
+
+
+
+
+        </section>
+
+    </main>
+
+
+    <footer>
+        <p>
+            &copy; 2026 Alexander Olmedo.
+            Todos los derechos reservados.
+        </p>
+    </footer>
+
+</body>
+
+</html>
